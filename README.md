@@ -22,7 +22,6 @@ I have **6+ years** of experience in production infrastructure for Healthcare, F
 | [ci-lint-build](https://github.com/nahid-ete2019/ci-lint-build) | Lint, test and build in GitHub Actions |
 | [github-actions-ci-starter](https://github.com/nahid-ete2019/github-actions-ci-starter) | A beginner-friendly CI pipeline |
 | [reporting-agent](https://github.com/nahid-ete2019/reporting-agent) | AI agents (LangGraph, FastAPI) that research a topic and produce a PDF report |
-| [task-tracker-app-pwa](https://github.com/nahid-ete2019/task-tracker-app-pwa) | A Flutter and Supabase app for tasks, habits and goals |
 | [ansible-plays](https://github.com/nahid-ete2019/ansible-plays) | Small Ansible practice playbooks |
 
 ## Latest guides
