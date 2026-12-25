@@ -31,4 +31,4 @@ I have **6+ years** of experience in production infrastructure for Healthcare, F
 
 ## Let's work together
 
-**[Hire me on Upwork](https://www.upwork.com/freelancers/~01c49449034e02e143)** · [hello@nhslab.net](mailto:hello@nhslab.net) · [nhslab.net](https://nhslab.net) · [DEV Community](https://dev.to/nahidete2019)
+**[Hire me on Upwork](https://www.upwork.com/freelancers/~01c49449034e02e143)** · [hello@nhslab.net](mailto:hello@nhslab.net) · [nhslab.net](https://nhslab.net) · [DEV Community](https://dev.to/nahidete2019) · [X](https://x.com/nahidete2019)
